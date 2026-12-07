@@ -7,6 +7,8 @@ let p3 = Number(prompt('Você mora perto da vítima?'))
 let p4 = Number(prompt('Você devia a vítima?'))
 let p5 = Number(prompt('Você já trabalhou com a vítima?'))
 let sim = 0
+
+// estrutura condicional
 if(p1 === 1){
     sim = sim + 1
 }
