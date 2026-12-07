@@ -24,6 +24,8 @@ let mult = num1 * num2
 
 console.log('Multiplicação: ', mult)
 
+// Estrura Condicional
+
 if(mult > 100){
     console.log('Resultado maior que 100')
 }else{
@@ -37,3 +39,5 @@ if(nome === 'Aparecida'){
 }else{
     console.log('Login incorreto!')
 }
+
+
